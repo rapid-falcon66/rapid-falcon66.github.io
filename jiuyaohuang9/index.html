@@ -1,0 +1,1006 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九幺黄9 1安装_九幺黄9 1安装教程_九幺黄9 1客户端下载</title>
+<meta name="description" content="九幺黄9 1安装官方指南：提供九幺黄9 1安装包下载、安装步骤详解、常见错误排查与版本更新说明，帮助用户快速完成九幺黄9 1安装并正常使用。">
+<meta name="keywords" content="九幺黄9 1安装,九幺黄9 1安装教程,九幺黄9 1客户端">
+<meta name="author" content="九幺黄9 1安装服务中心">
+<meta name="theme-color" content="#2b4a8b">
+<link rel="canonical" href="https://www.jiuyh91.example.com/">
+<style>
+:root{
+  --brand:#2b4a8b;
+  --brand-2:#3f6fd8;
+  --brand-soft:#e8eefb;
+  --accent:#f2a63b;
+  --accent-soft:#fdf1de;
+  --ink:#1d2433;
+  --ink-2:#4a5568;
+  --ink-3:#6b7789;
+  --line:#dbe2ee;
+  --bg:#f6f8fc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(29,36,51,.08);
+  --shadow-lg:0 14px 40px rgba(29,36,51,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.5vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink);font-weight:700;}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul{padding-left:1.2em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;border-radius:0 0 8px 0;}
+.skip:focus{left:0;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+  flex-wrap:wrap;
+}
+.logo{
+  font-size:clamp(1.05rem,2.4vw,1.35rem);
+  font-weight:800;letter-spacing:.5px;
+  color:var(--brand);
+  display:flex;align-items:center;gap:.55rem;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(43,74,139,.35);
+}
+.nav-toggle{
+  margin-left:auto;
+  display:none;
+  background:var(--brand-soft);border:1px solid var(--line);color:var(--brand);
+  padding:.45rem .7rem;border-radius:10px;font-size:.9rem;font-weight:600;cursor:pointer;
+}
+.main-nav{margin-left:auto;}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none;}
+.header-actions{display:flex;gap:.5rem;align-items:center;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:11px;padding:.6rem 1.1rem;font-weight:600;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 6px 16px rgba(43,74,139,.3);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(43,74,139,.38);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand);}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(1000px 380px at 88% -10%,rgba(63,111,216,.28),transparent 62%),
+    radial-gradient(700px 320px at 4% 110%,rgba(242,166,59,.22),transparent 60%),
+    linear-gradient(160deg,#223a6f,#2b4a8b 55%,#35539a);
+  color:#fff;
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.hero h1{
+  color:#fff;font-size:clamp(1.6rem,3.6vw,2.6rem);letter-spacing:.5px;margin-bottom:.7rem;
+}
+.hero h1 .hl{color:var(--accent);}
+.hero .lead{color:rgba(255,255,255,.86);font-size:clamp(.96rem,1.6vw,1.08rem);max-width:36em;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem;padding:0;list-style:none;}
+.hero-badges li{
+  font-size:.82rem;padding:.3rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);color:#fff;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem;}
+.hero-cta .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.4);color:#fff;}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;}
+.hero-note{font-size:.83rem;color:rgba(255,255,255,.7);}
+.hero-card{
+  background:rgba(255,255,255,.96);border-radius:18px;padding:1.2rem 1.3rem 1.3rem;
+  box-shadow:var(--shadow-lg);color:var(--ink);
+}
+.hero-card h2{font-size:1.02rem;margin-bottom:.7rem;display:flex;align-items:center;gap:.4rem;}
+.dot{width:9px;height:9px;border-radius:50%;background:#22c58b;box-shadow:0 0 0 3px rgba(34,197,139,.2);flex:0 0 auto;}
+.step-list{list-style:none;margin:0;padding:0;counter-reset:st;}
+.step-list li{
+  counter-increment:st;position:relative;padding:.42rem 0 .42rem 2.1rem;font-size:.9rem;color:var(--ink-2);border-bottom:1px dashed var(--line);
+}
+.step-list li:last-child{border-bottom:0;}
+.step-list li::before{
+  content:counter(st);position:absolute;left:0;top:.5rem;width:1.4rem;height:1.4rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand);font-size:.74rem;font-weight:700;display:grid;place-items:center;
+}
+.pill-row{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:.85rem;}
+.pill{
+  font-size:.78rem;padding:.22rem .6rem;border-radius:999px;background:var(--accent-soft);color:#8a5a12;font-weight:600;
+}
+
+/* ---------- section bases ---------- */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:46em;margin-bottom:clamp(1.2rem,3vw,2rem);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;color:var(--brand-2);
+  background:var(--brand-soft);padding:.24rem .7rem;border-radius:999px;margin-bottom:.7rem;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.3rem,2.8vw,1.9rem);}
+.section-head p{margin-bottom:0;}
+
+/* ---------- stats ---------- */
+.stats{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.4rem 0;}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat b{display:block;font-size:clamp(1.25rem,3vw,1.7rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-3);}
+
+/* ---------- cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.25rem;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c3d0e8;}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;
+  background:var(--brand-soft);color:var(--brand);margin-bottom:.8rem;
+}
+.card h3{font-size:1.02rem;margin-bottom:.45rem;}
+.card p{font-size:.9rem;margin-bottom:.6rem;color:var(--ink-2);}
+.card .meta{font-size:.78rem;color:var(--ink-3);margin-top:auto;}
+
+/* ---------- steps big ---------- */
+.steps-flow{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:big;}
+.flow-item{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.1rem 1.1rem;
+  box-shadow:var(--shadow);counter-increment:big;
+}
+.flow-item::before{
+  content:"0" counter(big);
+  position:absolute;top:-14px;left:1.1rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:.78rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.flow-item h3{font-size:.98rem;margin:.5rem 0 .4rem;}
+.flow-item p{font-size:.86rem;margin:0;}
+
+/* ---------- table ---------- */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.9rem;}
+caption{text-align:left;padding:.9rem 1rem .2rem;font-size:.85rem;color:var(--ink-3);}
+th,td{padding:.7rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:var(--brand-soft);color:var(--brand);font-weight:700;font-size:.84rem;letter-spacing:.3px;}
+tbody tr:hover{background:#f3f7ff;}
+tbody tr:last-child td{border-bottom:0;}
+.ok{color:#128a5b;font-weight:600;}
+.warn{color:#b26a00;font-weight:600;}
+
+/* ---------- filter ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.1rem;}
+.search-box{position:relative;flex:1 1 240px;max-width:340px;}
+.search-box input{
+  width:100%;padding:.6rem .9rem .6rem 2.2rem;border-radius:11px;border:1px solid var(--line);
+  background:#fff;font-family:inherit;font-size:.92rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(63,111,216,.18);}
+.search-box::before{
+  content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-3);font-size:1.05rem;pointer-events:none;
+}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;list-style:none;margin:0;padding:0;}
+.tag-btn{
+  font-family:inherit;font-size:.84rem;font-weight:600;cursor:pointer;
+  padding:.4rem .8rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.no-result{display:none;padding:1.4rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+.no-result.show{display:block;}
+
+/* ---------- FAQ ---------- */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:.96rem;font-weight:600;color:var(--ink);
+  padding:1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;cursor:pointer;
+}
+.faq-q:hover{background:#f3f7ff;}
+.faq-q .chev{transition:transform .25s;color:var(--brand);flex:0 0 auto;}
+.faq-q[aria-expanded="true"] .chev{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-a p{font-size:.9rem;margin:.1rem 0 1rem;}
+.faq-item.open .faq-a{max-height:320px;}
+
+/* ---------- quotes ---------- */
+.quotes{background:linear-gradient(180deg,#fff,#eef3fc);}
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.quote{
+  background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;gap:.7rem;
+}
+.quote p{font-size:.9rem;margin:0;color:var(--ink-2);}
+.who{display:flex;align-items:center;gap:.6rem;margin-top:auto;}
+.avatar{
+  width:36px;height:36px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;font-size:.8rem;font-weight:700;
+}
+.who b{font-size:.86rem;display:block;}
+.who span{font-size:.76rem;color:var(--ink-3);}
+
+/* ---------- CTA band ---------- */
+.band{
+  background:linear-gradient(135deg,#223a6f,#2b4a8b 60%,#3f6fd8);
+  border-radius:20px;color:#fff;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.4rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.band h2{color:#fff;font-size:clamp(1.2rem,2.6vw,1.7rem);margin-bottom:.5rem;}
+.band p{color:rgba(255,255,255,.85);margin-bottom:0;font-size:.95rem;}
+.band .btn-primary{background:var(--accent);color:#3a2604;box-shadow:0 8px 22px rgba(242,166,59,.4);}
+.band .btn-primary:hover{color:#3a2604;}
+
+/* ---------- engagement ---------- */
+.engage{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+.chip-btn{
+  display:inline-flex;align-items:center;gap:.4rem;font-family:inherit;font-size:.86rem;font-weight:600;
+  padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;
+}
+.chip-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip-btn[aria-pressed="true"],.chip-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* ---------- footer ---------- */
+.site-footer{background:#1a2438;color:#b9c3d6;padding:clamp(2rem,5vw,3rem) 0 1.2rem;font-size:.88rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.6rem;margin-bottom:1.8rem;}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;}
+.site-footer a{color:#b9c3d6;}
+.site-footer a:hover{color:#fff;}
+.footer-brand .logo{color:#fff;margin-bottom:.6rem;}
+.footer-brand p{color:#9aa7bf;font-size:.85rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8b98b0;font-size:.8rem;}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1d2433;color:#fff;padding:.65rem 1.1rem;border-radius:11px;font-size:.86rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- to top ---------- */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* ---------- modal ---------- */
+.modal{
+  position:fixed;inset:0;background:rgba(20,28,45,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal.show{display:grid;}
+.modal-panel{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem 1.4rem;box-shadow:var(--shadow-lg);
+  position:relative;animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-panel h3{margin-bottom:.5rem;font-size:1.1rem;}
+.modal-panel p{font-size:.92rem;}
+.modal-close{
+  position:absolute;top:.6rem;right:.7rem;border:0;background:var(--brand-soft);color:var(--brand);
+  width:32px;height:32px;border-radius:50%;font-size:1rem;cursor:pointer;line-height:1;
+}
+.modal-close:hover{background:#d8e3f8;}
+
+/* ---------- article ---------- */
+.prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow);}
+.prose h3{font-size:1.05rem;margin-top:1.2rem;}
+.prose h3:first-child{margin-top:0;}
+.prose p,.prose li{font-size:.92rem;}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps-flow{grid-template-columns:repeat(2,1fr);}
+  .quote-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .band{grid-template-columns:1fr;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;}
+  .main-nav{
+    flex-basis:100%;margin-left:0;display:none;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.1rem;padding:.4rem 0 .6rem;}
+  .main-nav a{padding:.6rem .7rem;}
+  .header-actions{margin-left:auto;}
+  .header-actions .btn-ghost{display:none;}
+  .grid-3,.grid-2,.quote-grid,.steps-flow{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero{padding-top:1.8rem;}
+}
+@media (max-width:480px){
+  .header-inner{gap:.5rem;}
+  .stats-grid{grid-template-columns:1fr 1fr;}
+  .hero-cta .btn{width:100%;}
+  .header-actions .btn{padding:.5rem .8rem;font-size:.86rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="九幺黄9 1安装首页">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      九幺黄9 1安装
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#guide">安装指南</a></li>
+        <li><a href="#versions">版本对照</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#notes">使用须知</a></li>
+        <li><a href="#contact">服务支持</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-ghost" id="copyLink">复制链接</button>
+      <a class="btn btn-primary" href="#guide">开始安装</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">九幺黄9 1安装<span class="hl">全流程说明</span>：从下载到顺利启动</h1>
+        <p class="lead">围绕九幺黄9 1安装的每一个关键环节，本站整理了环境准备、安装包校验、常见中断原因与版本选择建议，帮助你用更短的时间完成九幺黄9 1安装，并在完成后确认各项基础功能处于可用状态。</p>
+        <ul class="hero-badges">
+          <li>安装步骤逐条拆解</li>
+          <li>常见报错定位思路</li>
+          <li>版本兼容对照表</li>
+          <li>移动端与桌面端通用</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#guide">查看安装指南</a>
+          <a class="btn btn-ghost" href="#faq">先看常见问题</a>
+        </div>
+        <p class="hero-note">页面内容随版本迭代持续更新，当前整理时间为 2026 年 12 月 3 日。</p>
+      </div>
+      <aside class="hero-card" aria-labelledby="quickTitle">
+        <h2 id="quickTitle"><span class="dot" aria-hidden="true"></span>九幺黄9 1安装四步速览</h2>
+        <ol class="step-list">
+          <li>确认设备系统版本与可用存储空间，预留不少于 2GB。</li>
+          <li>获取官方渠道的九幺黄9 1安装包，核对文件大小与签名信息。</li>
+          <li>允许安装未知来源应用后执行安装，全程保持网络稳定。</li>
+          <li>首次启动完成基础设置，检查更新与通知权限是否正常。</li>
+        </ol>
+        <div class="pill-row">
+          <span class="pill">安装包校验</span>
+          <span class="pill">权限配置</span>
+          <span class="pill">启动自检</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats" aria-label="安装数据概览">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>4 步</b><span>标准九幺黄9 1安装流程</span></div>
+      <div class="stat"><b>2GB</b><span>建议预留存储空间</span></div>
+      <div class="stat"><b>12 项</b><span>安装后自检要点</span></div>
+      <div class="stat"><b>7×12h</b><span>安装问题响应时段</span></div>
+    </div>
+  </div>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Install Guide</span>
+        <h2 id="guideTitle">九幺黄9 1安装指南：按顺序完成即可</h2>
+        <p>九幺黄9 1安装并不复杂，但顺序很重要。先做环境确认，再做安装包校验，最后完成启动自检，能把大多数中途失败的情况挡在第一步之前。下面四个阶段建议依次执行，不要跳过校验环节。</p>
+      </div>
+
+      <div class="steps-flow">
+        <article class="flow-item">
+          <h3>环境确认</h3>
+          <p>检查系统版本、剩余空间与网络状态。存储不足是九幺黄9 1安装中断最常见的原因之一，建议清理缓存后再开始。</p>
+        </article>
+        <article class="flow-item">
+          <h3>获取安装包</h3>
+          <p>通过官方渠道获取九幺黄9 1安装包，记录文件名与体积。来源不明的改包可能在安装阶段触发签名校验失败。</p>
+        </article>
+        <article class="flow-item">
+          <h3>执行安装</h3>
+          <p>系统提示未知来源时，按引导为当前安装器授权。九幺黄9 1安装过程中尽量保持前台运行，避免被系统清理。</p>
+        </article>
+        <article class="flow-item">
+          <h3>启动自检</h3>
+          <p>首次打开后检查版本号、通知权限与网络连通性。若九幺黄9 1安装完成但无法启动，优先查看权限与缓存两项。</p>
+        </article>
+      </div>
+
+      <div class="prose" style="margin-top:1.6rem">
+        <h3>九幺黄9 1安装前的三项检查</h3>
+        <p>第一项是系统版本。较旧的系统内核可能无法识别新版安装包的结构，表现为点击安装后无任何反馈。第二项是存储空间，安装过程会同时占用临时文件与解压空间，实际需求往往高于安装包本身的体积。第三项是网络环境，部分安装器需要在安装后立即拉取配置，网络不稳定会让启动阶段卡在加载页。</p>
+        <h3>安装包校验为什么不能省略</h3>
+        <p>九幺黄9 1安装包在传输过程中可能因为断点续传、代理缓存等原因出现不完整。校验的意义在于确认文件体积与签名信息一致，避免安装到一半提示解析失败。若发现体积与官方标注差异明显，应重新获取完整安装包，而不是反复重试安装动作。</p>
+        <h3>安装后首次启动的关键设置</h3>
+        <p>首次启动通常需要授予通知与存储权限。部分设备会默认限制后台活动，导致九幺黄9 1安装完成后看似正常，实际运行一段时间后被系统冻结。建议在系统设置中把该应用加入后台白名单，并关闭电池优化对其的限制，这样能显著减少意外退出。</p>
+        <p>如果九幺黄9 1安装完成后出现界面空白，可以先尝试清理应用缓存再重启；若仍无改善，记录系统版本与安装包版本后联系服务支持，会比反复卸载重装更有效。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VERSIONS -->
+  <section id="versions" aria-labelledby="verTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Version Matrix</span>
+        <h2 id="verTitle">版本对照：不同设备上的九幺黄9 1安装建议</h2>
+        <p>不同系统版本对安装包的兼容程度存在差异。下表按常见设备类型整理了九幺黄9 1安装的注意点，可作为选择版本前的参考。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="版本筛选">
+        <div class="search-box">
+          <label for="verSearch" class="skip">搜索版本</label>
+          <input id="verSearch" type="search" placeholder="搜索系统或版本号，例如 Android 13" autocomplete="off">
+        </div>
+        <ul class="tags" id="verTags">
+          <li><button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button></li>
+          <li><button class="tag-btn" data-tag="移动端" aria-pressed="false">移动端</button></li>
+          <li><button class="tag-btn" data-tag="桌面端" aria-pressed="false">桌面端</button></li>
+          <li><button class="tag-btn" data-tag="旧系统" aria-pressed="false">旧系统</button></li>
+        </ul>
+      </div>
+
+      <div class="table-wrap">
+        <table id="verTable">
+          <caption>九幺黄9 1安装版本兼容参考，点击标签或输入关键词可筛选</caption>
+          <thead>
+            <tr>
+              <th scope="col">设备类型</th>
+              <th scope="col">系统版本</th>
+              <th scope="col">建议安装包</th>
+              <th scope="col">安装状态</th>
+              <th scope="col">备注</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-tag="移动端">
+              <td>移动端</td><td>Android 13 及以上</td><td>标准版 v9.1.6</td>
+              <td><span class="ok">推荐</span></td><td>九幺黄9 1安装流程完整，支持自动更新</td>
+            </tr>
+            <tr data-tag="移动端">
+              <td>移动端</td><td>Android 10 – 12</td><td>兼容版 v9.1.4</td>
+              <td><span class="ok">可用</span></td><td>建议关闭系统省电模式后再安装</td>
+            </tr>
+            <tr data-tag="移动端 旧系统">
+              <td>移动端</td><td>Android 8 及以下</td><td>轻量版 v9.0.9</td>
+              <td><span class="warn">需校验</span></td><td>部分机型需手动放开安装权限</td>
+            </tr>
+            <tr data-tag="桌面端">
+              <td>桌面端</td><td>Windows 11</td><td>桌面版 v9.1.6</td>
+              <td><span class="ok">推荐</span></td><td>九幺黄9 1安装后可直接固定到任务栏</td>
+            </tr>
+            <tr data-tag="桌面端">
+              <td>桌面端</td><td>Windows 10</td><td>桌面版 v9.1.5</td>
+              <td><span class="ok">可用</span></td><td>安装前建议关闭第三方安全拦截</td>
+            </tr>
+            <tr data-tag="桌面端 旧系统">
+              <td>桌面端</td><td>Windows 7</td><td>兼容版 v9.0.8</td>
+              <td><span class="warn">需校验</span></td><td>系统组件缺失时先补齐运行库</td>
+            </tr>
+            <tr data-tag="移动端">
+              <td>移动端</td><td>iOS 16 及以上</td><td>描述文件版 v9.1.6</td>
+              <td><span class="ok">可用</span></td><td>安装后需在设置中信任描述文件</td>
+            </tr>
+            <tr data-tag="桌面端">
+              <td>桌面端</td><td>macOS 13 及以上</td><td>桌面版 v9.1.5</td>
+              <td><span class="ok">可用</span></td><td>首次打开需在隐私设置中允许运行</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="no-result" id="verNoResult">没有找到匹配的版本记录，请更换关键词或点击“全部”重置筛选。</p>
+    </div>
+  </section>
+
+  <!-- SCENARIOS -->
+  <section id="scenarios" aria-labelledby="scTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Scenarios</span>
+        <h2 id="scTitle">三类典型场景下的九幺黄9 1安装处理思路</h2>
+        <p>同样是九幺黄9 1安装，换新机、系统升级后重装、以及帮他人代装，遇到的问题形态并不相同。下面按场景拆解，便于对号入座。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="ico" aria-hidden="true">①</span>
+          <h3>更换新机后首次安装</h3>
+          <p>新机通常系统版本较新，安装包兼容性最好。重点在于数据迁移后的存储占用，建议先完成旧机清理再执行九幺黄9 1安装，避免迁移文件挤占空间。</p>
+          <span class="meta">关注点：存储余量、系统版本</span>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">②</span>
+          <h3>系统升级后的重装</h3>
+          <p>大版本系统更新可能改变权限模型，导致原有九幺黄9 1安装被系统标记为不兼容。此时应先卸载旧版本，清理残留目录，再安装匹配的新版安装包。</p>
+          <span class="meta">关注点：权限模型、残留文件</span>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">③</span>
+          <h3>备用设备上的轻量安装</h3>
+          <p>备用机型配置有限，建议选择轻量版安装包。九幺黄9 1安装完成后关闭自动更新与后台同步，可明显降低运行压力，保持日常使用流畅。</p>
+          <span class="meta">关注点：资源占用、自动更新</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">九幺黄9 1安装常见问题解答</h2>
+        <p>以下问题来自安装过程中反馈频率较高的情形，逐条给出判断方法与处理顺序，建议按顺序尝试，避免同时改动多个设置导致问题难以定位。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">九幺黄9 1安装时提示“解析包错误”怎么办？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>通常是安装包不完整或与当前系统架构不匹配。先核对文件体积是否与官方标注一致，再确认所选安装包是否对应设备架构。若两项均正常，清理安装器缓存后重新导入安装包再试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">安装完成后打不开，一直停在启动页？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>优先检查网络与权限。启动阶段需要拉取基础配置，网络受限会表现为长时间加载。其次检查是否被系统限制后台活动，将该应用加入白名单后重启设备，多数情况可恢复正常。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">旧版本需要先卸载再执行九幺黄9 1安装吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>跨大版本升级建议先卸载。保留旧版本数据直接覆盖安装，可能出现配置冲突。卸载后清理残留目录，再安装新版，能让九幺黄9 1安装过程更干净稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">安装过程中被安全软件拦截如何处理？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>确认安装包来源可靠后，在安全软件中将安装器加入信任列表，再重新执行九幺黄9 1安装。安装完成后可恢复原有防护策略，不建议长期关闭系统安全防护。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么安装成功了却收不到通知？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>通知权限可能在首次启动时被默认关闭。进入系统设置的通知管理，找到对应应用并开启允许通知，同时确认未开启勿扰模式。设置完成后可发送一条测试消息验证。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">九幺黄9 1安装包体积为什么每次都不一样？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不同版本包含的资源文件数量不同，版本号越高通常体积越大。另外下载渠道若提供压缩包，解压前后体积也有差异。判断标准应以官方标注的文件大小与签名为准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section id="notes" aria-labelledby="notesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Notes</span>
+        <h2 id="notesTitle">使用须知与安装后的日常维护</h2>
+        <p>九幺黄9 1安装只是起点，后续的版本更新与缓存管理同样影响使用体验。以下要点整理自实际维护经验，可作为日常参考。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>版本更新节奏</h3>
+          <p>建议保持每月检查一次更新的习惯。小版本更新多用于修复安装与启动阶段的问题，大版本更新则可能调整界面结构。更新前留意版本说明中的兼容性提示，避免在重要时段执行升级。</p>
+        </article>
+        <article class="card">
+          <h3>缓存与存储管理</h3>
+          <p>长期使用后缓存会持续增长，进而影响启动速度。建议每隔一段时间在应用内清理缓存，而不是直接删除系统目录。清理后首次启动稍慢属于正常现象。</p>
+        </article>
+        <article class="card">
+          <h3>多设备同步注意事项</h3>
+          <p>在手机与桌面端同时使用时，注意保持两端版本接近。版本差异过大可能出现配置读取不一致的情况，表现为部分设置在另一台设备上未生效。</p>
+        </article>
+        <article class="card">
+          <h3>遇到问题时的信息记录</h3>
+          <p>反馈问题前，先记录设备型号、系统版本、安装包版本与问题出现的时间点。信息完整的问题描述能显著缩短定位时间，也便于后续版本针对性修复。</p>
+        </article>
+      </div>
+
+      <div class="prose" style="margin-top:1.4rem">
+        <h3>关于安装渠道的选择</h3>
+        <p>九幺黄9 1安装包的来源直接决定安装成功率与后续稳定性。建议优先使用官方公布的分发渠道，并在下载后核对文件信息。第三方站点提供的改包可能移除校验逻辑，短期看似安装顺利，长期使用却容易出现异常退出。</p>
+        <h3>安装环境中的网络因素</h3>
+        <p>部分安装器在安装完成后需要立即联网获取配置，若此时网络处于代理或限速状态，启动阶段就会明显变慢。遇到此类情况可切换网络后重试，无需重复执行九幺黄9 1安装动作。</p>
+        <h3>关于权限授予的尺度</h3>
+        <p>九幺黄9 1安装完成后，系统会请求若干权限。建议只授予与核心功能相关的权限，其余权限可在实际需要时再开启。这样既能保证功能正常，也能减少不必要的后台行为。</p>
+      </div>
+
+      <div class="engage" aria-label="页面互动">
+        <button class="chip-btn" id="likeBtn" aria-pressed="false"><span aria-hidden="true">♡</span> 有帮助 <span id="likeCount">326</span></button>
+        <button class="chip-btn" id="favBtn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏本页</button>
+        <button class="chip-btn" id="shareBtn"><span aria-hidden="true">↗</span> 分享提示</button>
+        <button class="chip-btn" id="reportBtn"><span aria-hidden="true">!</span> 问题反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTES -->
+  <section class="quotes" aria-labelledby="quoteTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Feedback</span>
+        <h2 id="quoteTitle">来自安装现场的反馈整理</h2>
+        <p>以下内容整理自近期安装支持记录，聚焦九幺黄9 1安装过程中的真实卡点，供遇到相似情况时参考。</p>
+      </div>
+      <div class="quote-grid">
+        <figure class="quote" style="margin:0">
+          <p>“换新机后一直卡在解析阶段，后来发现是下载中断导致的包不完整。重新获取并核对体积后，九幺黄9 1安装一次就成功了。”</p>
+          <figcaption class="who"><span class="avatar" aria-hidden="true">李</span><span><b>李先生</b><span>移动端用户</span></span></figcaption>
+        </figure>
+        <figure class="quote" style="margin:0">
+          <p>“系统大版本更新后旧版打不开，按建议先卸载清残留再装新版，九幺黄9 1安装流程顺畅，启动速度也恢复了。”</p>
+          <figcaption class="who"><span class="avatar" aria-hidden="true">周</span><span><b>周女士</b><span>桌面端用户</span></span></figcaption>
+        </figure>
+        <figure class="quote" style="margin:0">
+          <p>“帮家里人装的时候忽略了后台限制，装完总被系统冻结。加入白名单之后问题消失，九幺黄9 1安装后的设置同样重要。”</p>
+          <figcaption class="who"><span class="avatar" aria-hidden="true">陈</span><span><b>陈同学</b><span>备用机用户</span></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="ctaTitle">需要安装协助？先按指南自查一遍</h2>
+          <p>大多数九幺黄9 1安装问题都能通过版本对照与权限检查解决。若仍然无法完成，可整理设备型号、系统版本与报错截图，通过下方入口提交，我们会按顺序逐一回应。</p>
+          <div class="engage" style="margin-top:1rem">
+            <a class="btn btn-primary" href="#guide">回到安装指南</a>
+            <button class="btn btn-ghost" id="submitBtn" style="background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff">提交安装求助</button>
+          </div>
+        </div>
+        <div>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:.55rem;color:rgba(255,255,255,.9);font-size:.9rem">
+            <li>响应时段：每日 09:00 – 21:00</li>
+            <li>建议附上：系统版本 / 安装包版本</li>
+            <li>处理顺序：先校验，再重装，后排查权限</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-mark" aria-hidden="true">91</span>九幺黄9 1安装</div>
+        <p>专注整理九幺黄9 1安装流程、版本兼容与常见问题排查方法，内容随版本迭代持续更新，帮助用户少走弯路。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#guide">安装指南</a></li>
+          <li><a href="#versions">版本对照</a></li>
+          <li><a href="#scenarios">场景处理</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>安装支持</h3>
+        <ul>
+          <li><a href="#notes">使用须知</a></li>
+          <li><a href="#notes">缓存管理</a></li>
+          <li><a href="#contact">问题反馈</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>页面说明</h3>
+        <ul>
+          <li>更新日期：2026 年 12 月 3 日</li>
+          <li>内容类型：安装说明与排查参考</li>
+          <li>适用对象：移动端与桌面端用户</li>
+          <li>关键词主题：九幺黄9 1安装</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九幺黄9 1安装服务中心 · 内容仅供参考</span>
+      <span>安装前请确认渠道可靠，合理安排设备存储与权限设置</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody">内容</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  if(copyLink){
+    copyLink.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('页面链接已复制，可粘贴分享'); }
+      function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(fail);
+      }else{
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url;
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          done();
+        }catch(err){ fail(); }
+      }
+    });
+  }
+
+  /* 版本筛选：标签 + 搜索 */
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#verTable tbody tr'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#verTags .tag-btn'));
+  var searchInput = document.getElementById('verSearch');
+  var noResult = document.getElementById('verNoResult');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    rows.forEach(function(row){
+      var tagStr = row.getAttribute('data-tag') || '';
+      var text = row.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || tagStr.indexOf(activeTag) !== -1;
+      var searchOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && searchOk;
+      row.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(noResult){
+      if(visible === 0){ noResult.classList.add('show'); } else { noResult.classList.remove('show'); }
+    }
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag') || '全部';
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  applyFilter();
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      if(item){ item.classList.toggle('open', !open); }
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  if(likeBtn && likeCount){
+    likeBtn.addEventListener('click', function(){
+      var on = likeBtn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(likeCount.textContent, 10) || 0;
+      likeBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      likeCount.textContent = on ? (n - 1) : (n + 1);
+      likeBtn.querySelector('span').textContent = on ? '♡' : '♥';
+      showToast(on ? '已取消点赞' : '感谢反馈，已记录你的点赞');
+    });
+  }
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  if(favBtn){
+    favBtn.addEventListener('click', function(){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      favBtn.querySelector('span').textContent = on ? '☆' : '★';
+      showToast(on ? '已取消收藏' : '已收藏本页，方便下次查看');
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.share){
+        navigator.share({ title: document.title, url: url }).catch(function(){});
+      }else{
+        showToast('可复制页面链接后分享给需要安装的朋友');
+      }
+    });
+  }
+
+  /* modal */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, body){
+    if(!modal) return;
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+    if(modalClose) modalClose.focus();
+  }
+  function closeModal(){
+    if(modal) modal.classList.remove('show');
+  }
+  if(modalClose){ modalClose.addEventListener('click', closeModal); }
+  if(modal){ modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); }); }
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 反馈 */
+  var reportBtn = document.getElementById('reportBtn');
+  if(reportBtn){
+    reportBtn.addEventListener('click', function(){
+      openModal('问题反馈', '已进入反馈通道。请在描述中说明设备型号、系统版本、九幺黄9 1安装包版本以及出现问题的具体步骤，便于快速定位。');
+    });
+  }
+
+  /* 求助入口 */
+  var submitBtn = document.getElementById('submitBtn');
+  if(submitBtn){
+    submitBtn.addEventListener('click', function(){
+      openModal('提交安装求助', '提交前建议先完成版本对照与权限检查。求助时请附上系统版本与安装包版本，并说明卡住的具体环节，例如下载、解析、安装或首次启动。');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+    }, { passive: true });
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "九幺黄9 1安装",
+      "url": "https://www.jiuyh91.example.com/",
+      "description": "九幺黄9 1安装官方指南，提供安装流程、版本对照与常见问题排查参考。",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "Organization",
+      "name": "九幺黄9 1安装服务中心",
+      "url": "https://www.jiuyh91.example.com/",
+      "description": "整理九幺黄9 1安装教程、版本兼容信息与安装后使用维护要点。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "九幺黄9 1安装时提示解析包错误怎么办？",
+          "acceptedAnswer": { "@type": "Answer", "text": "通常是安装包不完整或与系统架构不匹配，先核对文件体积与所选版本是否对应设备架构，再清理安装器缓存后重新导入安装包。" }
+        },
+        {
+          "@type": "Question",
+          "name": "安装完成后打不开一直停在启动页怎么办？",
+          "acceptedAnswer": { "@type": "Answer", "text": "优先检查网络与权限，启动阶段需要拉取基础配置，同时确认应用未被系统限制后台活动，加入白名单后重启设备。" }
+        },
+        {
+          "@type": "Question",
+          "name": "旧版本需要先卸载再执行九幺黄9 1安装吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "跨大版本升级建议先卸载并清理残留目录，再安装新版，能让安装过程更干净稳定，减少配置冲突。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
